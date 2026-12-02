@@ -1,0 +1,12 @@
+LOVE.exe - Spielpaket
+
+SOFORT SPIELEN
+1. ZIP-Datei entpacken.
+2. WebGame\index.html in Chrome oder Edge öffnen.
+3. Spielstände werden lokal in diesem Browser gespeichert.
+
+UNITY-PROJEKT
+Assets, Packages und ProjectSettings enthalten das Unity-Projekt. Die Editor-Version steht in ProjectSettings\ProjectVersion.txt.
+
+HINWEIS
+Der WebGame-Ordner enthält die vollständige spielbare Browserfassung. Im Unity-Ordner liegt das ursprüngliche Projekt; ein Unity-WebGL-Build ist in diesem Paket nicht enthalten.
